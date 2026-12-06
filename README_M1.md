@@ -1,5 +1,8 @@
 # Campus Research Matchmaker — Member 1 screens (24F-0713)
 
+Screens (Member 2, written by Member 1 as cover): S-04 Home (/home), S-05 Explore (/explore), S-06 Project Details (/project/:id).
+States via ?state= : S-04 default, empty, error, loading, offline; S-05 default, empty, error, sheet, loading, offline, filtered, closed; S-06 default, closed, missing, error, loading, offline, saved.
+
 Screens: S-01 Splash + Log in, S-02 Register (University SSO), S-03 Onboarding ("Set up your profile"), S-10 Application Submitted.
 Stack: Vite + React 19 + Tailwind CSS 3 + react-router-dom 7 (HashRouter) + lucide-react + Inter.
 
