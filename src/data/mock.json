@@ -1,0 +1,224 @@
+{
+  "student": {
+    "name": "Usman Ahmad",
+    "roll": "24F-0783",
+    "department": "BS Computer Science",
+    "cgpa": 3.2,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "SQL"
+    ]
+  },
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Crop Disease Detection Using ML",
+      "supervisor": "Dr. Arshad",
+      "department": "Computer Science",
+      "status": "Active",
+      "minGpa": 3.0,
+      "skills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "hours": 8
+    },
+    {
+      "id": "p2",
+      "title": "Urdu Sentiment Analysis Corpus",
+      "supervisor": "Dr. Imran Ali",
+      "department": "Software Engineering",
+      "status": "Active",
+      "minGpa": 2.8,
+      "skills": [
+        "Python",
+        "NLP"
+      ],
+      "hours": 6
+    },
+    {
+      "id": "p3",
+      "title": "Campus Energy Usage Dashboard",
+      "supervisor": "Dr. Farah Khan",
+      "department": "Electrical Engineering",
+      "status": "Active",
+      "minGpa": 2.5,
+      "skills": [
+        "JavaScript",
+        "SQL"
+      ],
+      "hours": 5
+    }
+  ],
+  "applications": [
+    {
+      "id": "a2",
+      "projectId": "p2",
+      "status": "Shortlisted",
+      "appliedOn": "2026-11-01",
+      "updatedAgo": "1 day ago",
+      "history": [
+        {
+          "step": "Submitted",
+          "date": "01 Nov 2026"
+        },
+        {
+          "step": "Under Review",
+          "date": "03 Nov 2026"
+        },
+        {
+          "step": "Shortlisted",
+          "date": "04 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "a1",
+      "projectId": "p1",
+      "status": "Under Review",
+      "appliedOn": "2026-11-04",
+      "updatedAgo": "2 days ago",
+      "history": [
+        {
+          "step": "Submitted",
+          "date": "04 Nov 2026"
+        },
+        {
+          "step": "Under Review",
+          "date": "03 Dec 2026"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "projectId": "p3",
+      "status": "Submitted",
+      "appliedOn": "2026-10-29",
+      "updatedAgo": "5 days ago",
+      "history": [
+        {
+          "step": "Submitted",
+          "date": "29 Oct 2026"
+        }
+      ]
+    }
+  ],
+  "applicants": [
+    {
+      "id": "u1",
+      "name": "Usman Ahmad",
+      "roll": "24F-0783",
+      "program": "BS CS",
+      "semester": 5,
+      "cgpa": 3.2,
+      "skills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "statement": "Built a CNN leaf classifier in Python for my AI course and can give 8 hours a week. I want to learn how to label field images and test models on real crop data.",
+      "status": "Submitted"
+    },
+    {
+      "id": "u2",
+      "name": "Sara Khan",
+      "roll": "24F-0619",
+      "program": "BS CS",
+      "semester": 5,
+      "cgpa": 3.54,
+      "skills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "statement": "Completed a computer vision lab project on plant datasets and have used PyTorch for image augmentation.",
+      "status": "Shortlisted"
+    },
+    {
+      "id": "u3",
+      "name": "Bilal Tariq",
+      "roll": "24F-0802",
+      "program": "BS SE",
+      "semester": 5,
+      "cgpa": 3.05,
+      "skills": [
+        "Python"
+      ],
+      "statement": "Experienced in Python data scripts and keen to learn ML. I cleaned survey data for a society project last semester.",
+      "status": "Submitted"
+    },
+    {
+      "id": "u4",
+      "name": "Hira Naveed",
+      "roll": "24F-0655",
+      "program": "BS DS",
+      "semester": 5,
+      "cgpa": 2.9,
+      "skills": [
+        "Machine Learning"
+      ],
+      "statement": "I have trained small regression and classification models in my data science courses.",
+      "status": "Submitted"
+    }
+  ],
+  "postings": [
+    {
+      "id": "p1",
+      "title": "Crop Disease Detection Using ML",
+      "department": "Computer Science",
+      "hours": 8,
+      "duration": "1 semester",
+      "skills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "minGpa": 3.0,
+      "status": "Active",
+      "applicants": 4,
+      "meetAll": 2,
+      "scope": "Train CNN models on field leaf images collected from Punjab farms, then test them on new photos. You should have passed AI or Machine Learning and be comfortable with Python and Git.",
+      "updated": "Published 2 weeks ago"
+    },
+    {
+      "id": "p4",
+      "title": "Automated Grading Assistant",
+      "department": "Computer Science",
+      "hours": 6,
+      "duration": "1 semester",
+      "skills": [
+        "Python",
+        "NLP"
+      ],
+      "minGpa": 2.8,
+      "status": "Active",
+      "applicants": 1,
+      "meetAll": 0,
+      "scope": "Build a tool that gives first-pass feedback on programming assignments.",
+      "updated": "Published 4 days ago"
+    },
+    {
+      "id": "p5",
+      "title": "Smart Irrigation Sensor Network",
+      "department": "Computer Science",
+      "hours": "",
+      "duration": "",
+      "skills": [],
+      "minGpa": "",
+      "status": "Draft",
+      "applicants": 0,
+      "meetAll": 0,
+      "scope": "Low-cost soil sensors that report moisture to a dashboard.",
+      "updated": "Last edited yesterday"
+    }
+  ],
+  "skillOptions": [
+    "Python",
+    "Machine Learning",
+    "NLP",
+    "JavaScript",
+    "SQL",
+    "Data Analysis",
+    "Embedded C",
+    "LaTeX",
+    "Git"
+  ]
+}

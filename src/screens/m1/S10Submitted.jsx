@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { BadgeCheck, Clock, Loader2 } from 'lucide-react';
-import Button from '../../components/Button.jsx';
-import DemoBar from '../../components/DemoBar.jsx';
-import NavBar from '../../components/NavBar.jsx';
-import PhoneFrame from '../../components/PhoneFrame.jsx';
-import StatusBadge from '../../components/StatusBadge.jsx';
-import Toast from '../../components/Toast.jsx';
+import Button from '../../components/ds/Button.jsx';
+import DemoBar from '../../components/ds/DemoBar.jsx';
+import NavBar from '../../components/ds/NavBar.jsx';
+import PhoneFrame from '../../components/ds/PhoneFrame.jsx';
+import StatusBadge from '../../components/ds/StatusBadge.jsx';
+import Toast from '../../components/ds/Toast.jsx';
 import { useForcedState, useOffline } from '../../lib/hooks.js';
 import { MSG } from '../../lib/validators.js';
 
@@ -19,8 +19,8 @@ export default function S10Submitted() {
   const forced = useForcedState();
   const offlineReal = useOffline();
   const timer = useRef();
-  const project = state?.project ?? 'Machine Learning Lab';
-  const professor = state?.professor ?? 'Dr. Arshad';
+  const project = state?.title ?? state?.project ?? 'Machine Learning Lab';
+  const professor = state?.supervisor ?? state?.professor ?? 'Dr. Arshad';
   const [phase, setPhase] = useState('sending'); // sending | submitted | saved
 
   useEffect(() => {
@@ -41,21 +41,21 @@ export default function S10Submitted() {
       <PhoneFrame>
         {phase === 'saved' && <Toast type="error">{MSG.savedOffline}</Toast>}
         <div className="flex min-h-[800px] flex-col items-center px-6 pb-24 pt-24 text-center">
-          {phase === 'sending' && <Loader2 size={56} className="animate-spin text-primary" aria-hidden="true" />}
-          {phase === 'submitted' && <BadgeCheck size={96} strokeWidth={1.5} className="text-success" aria-hidden="true" />}
-          {phase === 'saved' && <Clock size={56} strokeWidth={1.5} className="text-muted" aria-hidden="true" />}
-          <h1 className="mt-6 text-2xl font-bold text-ink" aria-live="polite">{title}</h1>
+          {phase === 'sending' && <Loader2 size={56} className="animate-spin text-ds-primary" aria-hidden="true" />}
+          {phase === 'submitted' && <BadgeCheck size={96} strokeWidth={1.5} className="text-ds-success" aria-hidden="true" />}
+          {phase === 'saved' && <Clock size={56} strokeWidth={1.5} className="text-ds-muted" aria-hidden="true" />}
+          <h1 className="mt-6 text-2xl font-bold text-ds-ink" aria-live="polite">{title}</h1>
           {done && (
             <>
-              <p className="mt-2 text-base text-muted">Your application for “{project}” was sent to {professor}.</p>
+              <p className="mt-2 text-base text-ds-muted">Your application for “{project}” was sent to {professor}.</p>
               <div className="mt-4"><StatusBadge tone="primary">Submitted</StatusBadge></div>
-              <p className="mt-4 text-[13px] text-muted">You’ll be notified when {professor} responds</p>
+              <p className="mt-4 text-[13px] text-ds-muted">You’ll be notified when {professor} responds</p>
             </>
           )}
           {phase === 'saved' && <div className="mt-4"><StatusBadge tone="primary">Pending</StatusBadge></div>}
           <div className="mt-auto flex w-full flex-col gap-3 pt-10">
-            <Button disabled={!done} onClick={() => nav('/my-applications')}>View My Application</Button>
-            <Button variant="secondary" disabled={!done} onClick={() => nav('/home')}>Back to Home</Button>
+            <Button disabled={!done} onClick={() => nav('/applications')}>View My Application</Button>
+            <Button variant="secondary" disabled={!done} onClick={() => nav('/')}>Back to Home</Button>
           </div>
         </div>
         <NavBar active="myapp" />

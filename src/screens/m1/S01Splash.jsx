@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import Button from '../../components/Button.jsx';
-import DemoBar from '../../components/DemoBar.jsx';
-import Field from '../../components/Field.jsx';
-import Logo from '../../components/Logo.jsx';
-import PhoneFrame from '../../components/PhoneFrame.jsx';
-import Toast from '../../components/Toast.jsx';
+import Button from '../../components/ds/Button.jsx';
+import DemoBar from '../../components/ds/DemoBar.jsx';
+import Field from '../../components/ds/Field.jsx';
+import Logo from '../../components/ds/Logo.jsx';
+import PhoneFrame from '../../components/ds/PhoneFrame.jsx';
+import Toast from '../../components/ds/Toast.jsx';
 import { useForcedState, useOffline } from '../../lib/hooks.js';
 import { findUser, isOnboarded } from '../../lib/store.js';
 import { MSG, isUniversityEmail } from '../../lib/validators.js';
@@ -54,7 +54,7 @@ export default function S01Splash() {
     timer.current = setTimeout(() => {
       const user = findUser(email);
       if (user && user.password === password) {
-        nav(isOnboarded() ? '/home' : '/onboarding');
+        nav(isOnboarded() ? '/' : '/onboarding');
         return;
       }
       const remaining = Math.max(left - 1, 0);
@@ -71,8 +71,8 @@ export default function S01Splash() {
         <form onSubmit={submit} noValidate className="flex min-h-[800px] flex-col px-6 pb-8 pt-16">
           <Logo />
           <div className="mt-8">
-            <h1 className="text-2xl font-bold text-ink">Welcome back</h1>
-            <p className="mt-2 text-base text-muted">Log in to continue</p>
+            <h1 className="text-2xl font-bold text-ds-ink">Welcome back</h1>
+            <p className="mt-2 text-base text-ds-muted">Log in to continue</p>
           </div>
           <div className="mt-8 space-y-4">
             <Field id="email" label="University email" type="email" autoComplete="username" inputMode="email"
@@ -83,7 +83,7 @@ export default function S01Splash() {
             <Button loading={loading} disabled={!canSubmit} onClick={submit} className="mt-2">Log in</Button>
           </div>
           <div className="mt-auto flex flex-col items-center gap-3 pt-10">
-            <span className="text-[13px] text-muted">New here?</span>
+            <span className="text-[13px] text-ds-muted">New here?</span>
             <Button variant="secondary" onClick={() => nav('/register')}>Register now</Button>
           </div>
         </form>
